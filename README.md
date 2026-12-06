@@ -4,7 +4,7 @@
 [![CI build status](https://img.shields.io/github/actions/workflow/status/mopidy/mopidy-api-explorer/ci.yml)](https://github.com/mopidy/mopidy-api-explorer/actions/workflows/ci.yml)
 [![Test coverage](https://img.shields.io/codecov/c/gh/mopidy/mopidy-api-explorer)](https://codecov.io/gh/mopidy/mopidy-api-explorer)
 
-[Mopidy](https://mopidy.com/) extension which lets you explore the JSON-RPC API.
+[Mopidy](https://mopidy.com/) extension for exploring the JSON-RPC API in a web browser.
 
 
 ## Installation
