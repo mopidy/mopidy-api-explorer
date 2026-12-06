@@ -1,6 +1,6 @@
 [project]
 name = "mopidy-api-explorer"
-description = "Mopidy extension which lets you explore the JSON-RPC API"
+description = "Mopidy extension for exploring the JSON-RPC API in a web browser"
 readme = "README.md"
 requires-python = ">= 3.13"
 license = { text = "MIT" }

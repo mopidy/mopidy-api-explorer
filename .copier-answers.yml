@@ -5,4 +5,4 @@ author_full_name: Matthew Gamble
 dist_name: mopidy-api-explorer
 ext_name: api_explorer
 github_username: mopidy
-short_description: Mopidy extension which lets you explore the JSON-RPC API
+short_description: Mopidy extension for exploring the JSON-RPC API in a web browser
