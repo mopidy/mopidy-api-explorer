@@ -100,7 +100,7 @@ build and publish the release to
 
 ## Credits
 
-- Original author: [Janes Troha](https://github.com/dz0ny)
+- Original author: [Janez Troha](https://github.com/dz0ny)
 - Previous maintainer: [Matthew Gamble](https://github.com/djmattyg007)
 - Current maintainer: [Mopidy core developers](https://docs.mopidy.com/latest/about/maintainers/)
 - [Contributors](https://github.com/mopidy/mopidy-api-explorer/graphs/contributors)
